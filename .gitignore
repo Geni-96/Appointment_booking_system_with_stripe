@@ -1,0 +1,80 @@
+# Django# Django
+
+*.log*.log
+
+*.pot*.pot
+
+*.pyc*.pyc
+
+__pycache__/__pycache__/
+
+local_settings.pylocal_settings.py
+
+db.sqlite3db.sqlite3
+
+db.sqlite3-journaldb.sqlite3-journal
+
+media/media/
+
+
+
+# Environment Variables# Virtual Environment
+
+.env.venv/
+
+venv/
+
+# Virtual EnvironmentENV/
+
+.venv/env/
+
+venv/
+
+ENV/# IDE
+
+env/.vscode/
+
+.idea/
+
+# IDE*.swp
+
+.vscode/*.swo
+
+.idea/*~
+
+*.swp
+
+*.swo# OS
+
+.DS_Store
+
+# OSThumbs.db
+
+.DS_Store
+
+Thumbs.db# Stripe Keys (if using environment variables)
+
+.env
+
+# Distribution / packaging.env.example
+
+.Python
+
+build/# Static files (if collected)
+
+develop-eggs//static/
+
+dist//staticfiles/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
