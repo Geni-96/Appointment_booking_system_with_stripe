@@ -2,6 +2,11 @@
 
 A simple Django web application for booking appointments with integrated Stripe payment processing.
 
+<img width="1999" height="923" alt="image1" src="https://github.com/user-attachments/assets/3f3c8507-5728-44f2-a4c7-5ab1d061a67e" />
+<img width="1999" height="1014" alt="image3" src="https://github.com/user-attachments/assets/041d6658-5e81-4151-9f1f-5fec449ac1c2" />
+<img width="1999" height="596" alt="image4" src="https://github.com/user-attachments/assets/ca6e7eca-2487-4add-92ea-736ebbc9abb1" />
+<img width="1999" height="804" alt="image5" src="https://github.com/user-attachments/assets/e480137c-b7d3-43f0-8a7f-d23c6060557f" />
+
 ## Features
 
 - **Appointment Model**: Create appointments with provider name, appointment time, and client email
